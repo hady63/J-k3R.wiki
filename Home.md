@@ -1,0 +1,3 @@
+Welcome to the J-k3R wiki!
+so wake me up when its all over .....    
+rights of the constitution were debared.. help from india ..  
